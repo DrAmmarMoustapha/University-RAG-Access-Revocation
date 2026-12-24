@@ -1,5 +1,5 @@
 {
-  "title": "Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities",
+  "title": "Joint Access-Revocation Prediction for Evidence Selection in Fifth-Generation University RAG Assistants",
   "description": "<p>Experimental source code, synthetic inputs, benchmark results, per-case traces, figures, and reproduction instructions supporting the study of budget-constrained evidence selection under correlated access loss. The package contains 60,000 synthetic academic workflow cases and independent external benchmark analyses from anonymized enterprise histories and course documents. The academic linkage is simulated, not a field deployment. The repository preserves the numerical V5 experimental snapshot and the corrected decision figure aligned with the revised manuscript. Author-owned software is MIT-licensed; author-owned synthetic data and numerical results are CC BY 4.0. Third-party rights and source attribution are documented separately.</p>",
   "creators": [
     {
