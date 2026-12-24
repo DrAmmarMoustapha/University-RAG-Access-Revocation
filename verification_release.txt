@@ -1,0 +1,17 @@
+Running validate_results.py
+{'passed': True, 'comparison_rows': 432, 'paired_rows': 290000, 'text_decisions': 2400, 'zero_unauthorized_payloads': True, 'all_first_shift_batches_detected': True, 'no_pre_shift_alarms': True}
+Running verify_outputs.py
+results_amazon PASS 65375 18196
+results_amazon_90d PASS 20745 5805
+SyllabusQA PASS 1103 424
+Running audit.py
+{'source_reads': 48367, 'forbidden_reads': 0, 'decision_rows': 48002, 'text_decisions': 15442, 'replicate_rows': 50880, 'generation_trials': 325, 'gate_fixtures': 512, 'negative_control_detected': 15, 'status': 'PASS'}
+Running verify_v5.py
+V5 PASS: 60000 synthetic cases, 100000 controlled test outcomes, 96 assignment checks, 325 generation trials.
+All numerical checks passed.
+Enriched legacy_native: 94/8773 = +1.0715 pp
+Enriched fixed: 31/8773 = +0.3534 pp
+Enriched varied: 142/8773 = +1.6186 pp
+Academic linkage joint4-product4: 1/424 = +0.2358 pp
+Academic linkage joint5-joint4: 16/424 = +3.7736 pp
+Revised report numerical checks: PASS

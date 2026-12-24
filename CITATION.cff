@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research software or results, please cite this release."
+title: "University RAG Access Revocation: Evidence Selection Reproducibility Package"
+type: software
+authors:
+  - family-names: Moustapha
+    given-names: Ammar Chahid
+    orcid: "https://orcid.org/0009-0006-7361-3272"
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/DrAmmarMoustapha/University-RAG-Access-Revocation"
+license: MIT
+keywords:
+  - access control
+  - evidence selection
+  - correlated revocation
+  - retrieval-augmented generation
+  - reproducibility
