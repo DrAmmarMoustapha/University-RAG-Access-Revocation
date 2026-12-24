@@ -1,4 +1,4 @@
-# Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities
+# Joint Access-Revocation Prediction for Evidence Selection in Fifth-Generation University RAG Assistants
 
 **Reproducibility package — v1.0.0**
 
@@ -6,7 +6,7 @@
 
 **Author:** Ammar Chahid Moustapha · [ORCID](https://orcid.org/0009-0006-7361-3272)
 
-Supporting experimental material for the study *Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities* The study compares joint, independent-product and count-matched access-loss forecasts for budget-constrained evidence selection subject to authorization at reuse.
+Supporting experimental material for the study *Joint Access-Revocation Prediction for Evidence Selection in Fifth-Generation University RAG Assistants* The study compares joint, independent-product and count-matched access-loss forecasts for budget-constrained evidence selection subject to authorization at reuse.
 
 The package preserves the executed V5 experiments and aligns the reporting figure with the revised manuscript. It is not a live university security system or a field study. The manuscript itself is not distributed in this repository.
 
@@ -72,4 +72,4 @@ These are paired net gains on the corresponding evaluated subsets, not universal
 
 See [CITATION.cff](CITATION.cff). The author-owned software is MIT-licensed, and author-owned synthetic data and numerical results are CC BY 4.0. Third-party rights are preserved as documented in [THIRD_PARTY.md](THIRD_PARTY.md). Use the version-specific archival identifier when citing: https://doi.org/10.5281/zenodo.25615723.
 
-Moustapha, A. C. (2026). *Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25615723
+Moustapha, A. C. (2026). *Joint Access-Revocation Prediction for Evidence Selection in Fifth-Generation University RAG Assistants* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25615723
