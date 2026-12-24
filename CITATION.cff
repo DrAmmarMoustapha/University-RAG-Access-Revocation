@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this research software or results, please cite this release."
-title: "Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities"
+title: "Joint Access-Revocation Prediction for Evidence Selection in Fifth-Generation University RAG Assistants"
 type: software
 authors:
   - family-names: Moustapha
