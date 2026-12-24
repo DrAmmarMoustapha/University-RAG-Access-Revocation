@@ -1,12 +1,22 @@
 {
-  "title": "University RAG Access Revocation: Evidence Selection Reproducibility Package",
+  "title": "Dependence-Aware Evidence Selection under Correlated Access Revocation for RAG Assistants in Fifth-Generation Universities",
   "description": "<p>Experimental source code, synthetic inputs, benchmark results, per-case traces, figures, and reproduction instructions supporting the study of budget-constrained evidence selection under correlated access loss. The package contains 60,000 synthetic academic workflow cases and independent external benchmark analyses from anonymized enterprise histories and course documents. The academic linkage is simulated, not a field deployment. The repository preserves the numerical V5 experimental snapshot and the corrected decision figure aligned with the revised manuscript. Author-owned software is MIT-licensed; author-owned synthetic data and numerical results are CC BY 4.0. Third-party rights and source attribution are documented separately.</p>",
   "creators": [
-    {"name": "Moustapha, Ammar Chahid", "orcid": "0009-0006-7361-3272"}
+    {
+      "name": "Moustapha, Ammar Chahid",
+      "orcid": "0009-0006-7361-3272"
+    }
   ],
   "upload_type": "software",
   "access_right": "open",
   "license": "mit",
   "version": "1.0.0",
-  "keywords": ["access control", "evidence selection", "correlated revocation", "retrieval-augmented generation", "reproducibility", "higher education"]
+  "keywords": [
+    "access control",
+    "evidence selection",
+    "correlated revocation",
+    "retrieval-augmented generation",
+    "reproducibility",
+    "higher education"
+  ]
 }
